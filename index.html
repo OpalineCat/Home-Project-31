@@ -1,0 +1,31 @@
+<html>
+    <head>
+        <title>
+            World Folklore Day
+        </title>
+    </head>
+    <body>
+        <center>
+            <h1>
+                World Folklore Day!!
+            </h1>
+        </center>
+        <p>Brazi’s Folklore Day is celebrated on August 22 every year. The holiday, known as ‘Dia do Folclore,’ is an annual celebration of Brazil’s rich heritage and folk tradition. Countries across the world selected the date of this holiday to celebrate their country’s folk traditions. With dances and stories, the day serves as a means to raise awareness about the folkloric traditions of the country. Brazilian folklore has similarities to the folklore of several regions worldwide — Africa, Asia, and Europe. On this day, people get together for folk festivities to celebrate the unique culture of Brazil.
+</p>
+<img src="https://nationaltoday.com/wp-content/uploads/2022/06/Folklore-Day-1200x834.jpg.webp" alt="img">
+
+<h2> Lets All Have A Fun Time Today By Reversing Words!!</h2>
+<br>
+        <br>
+        <button onclick="check()">Click To Play</button>
+        <p id="p1p"></p>
+        <script>
+            function check(){
+                var input = prompt("Enter a word to check what its opposite could be.");
+                var Mystring=input.replace(/[^A-Z 0-9]/ig,"").toLowerCase();
+                var reversedinput = Mystring.split('').reverse().join('');
+                document.getElementById('p1p').innerHTML=reversedinput
+            }
+            </script>
+    </body>
+</html>
